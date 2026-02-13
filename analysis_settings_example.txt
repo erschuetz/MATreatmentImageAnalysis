@@ -1,0 +1,10 @@
+# Radii for centroid comparison: radius to identify the same centroid, radius to identify new centroids
+25, 25
+
+switch fractions,threshold algorithm,threshold_neighborhood,max threshold,min threshold,auto threshold,opening struct element,opening repetitions,closing struct element,closing repetitions
+0.25,global_manual,502,100,50,100,2x2square,2,5disc,3
+0.5,global_otsu,502,200,50,150,2x2square,2,5disc,3
+0.95,global_otsu,502,200,50,225,2x2square,2,5disc,3
+1.00,global_otsu,150,200,50,225,2x2square,2,5disc,3
+
+
